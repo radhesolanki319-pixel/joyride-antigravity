@@ -31,11 +31,13 @@ MediaProjection screen capture, aur upar status patti.
 
 ## Build
 
-GitHub Actions (`.github/workflows/build.yml`) push par
-release APK banata hai. Signing keystore repo ke bahar
-rehta hai; CI me woh base64 secret se decode hota hai
+GitHub Actions workflow (`.github/workflows/build.yml`)
+push par release APK banata hai. Signing keystore repo ke
+bahar rehta hai; CI me woh base64 secret se decode hota hai
 (`JOYRIDE_ANTI_KEYSTORE_B64`, `JOYRIDE_ANTI_PASSWORD`,
-`JOYRIDE_ANTI_ALIAS`).
+`JOYRIDE_ANTI_ALIAS`). Local Gradle na chale toh
+`tools/manual-build.sh` wahi APK aapt2 + kotlinc + d8 +
+apksigner se banata hai (v1 APK isi se bana tha).
 
 Seema sach: Code Assist v1internal Google ka andar wala
 raasta hai, public API nahi — Google kabhi bhi badal sakta
