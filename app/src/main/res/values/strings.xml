@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Joyride Anti</string>
+    <string name="controls_name" translatable="false">Joyride Anti Controls</string>
+    <string name="widget_name" translatable="false">Joyride Anti kholo</string>
+    <string name="accessibility_description">Joyride Anti tumhare kehne par screen padhta hai, tap, swipe aur type karta hai. Kaam sirf tab chalta hai jab tum app me hukum dete ho.</string>
+</resources>
